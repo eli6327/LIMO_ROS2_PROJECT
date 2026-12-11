@@ -6,7 +6,8 @@ SLAM과 3차원 좌표 변환을 공부한 뒤 LIMO 로봇에 적용한 2인 팀
 | :--- | :--- |
 | 목표 | SLAM 적용, YOLO 통합, 3차원 좌표 변환 구현 |
 | 환경 | LIMO / Ubuntu 20.04 / ROS 2 Foxy / RealSense D435i / 2D LiDAR |
-| 본인 담당 | SLAM기반 지도 작성 및 수정, 객체 검출, 좌표 변환 |
+| 본인 담당 | SLAM 기반 지도 작성 및 수정, 객체 검출, 좌표 변환 |
+| 팀원 담당 | 객체 검출, 좌표 변환, 마커 표시 코드 구현 및 통합 주도 |
 | 활용한 구성 | LIMO 드라이버, Cartographer, Nav2·AMCL, RealSense 드라이버, YOLOv3 사전학습 모델 |
 
 ![실험 결과 자료](https://github.com/user-attachments/assets/edeef7d7-1086-413c-8314-af90c7ee190b)
